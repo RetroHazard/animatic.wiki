@@ -25,7 +25,7 @@ Coming from AOM? Read [Migrating from AOM](Migrating-from-AOM) before the first 
 | [Main window](Main-Window) | Layout, status bar and progress, searching and tables, menus |
 | [Library pages](Library-Pages) | Overview, My list, Anime, Advanced search, Hashed files, Groups, Genres, Queue, Log and the anime detail window |
 | [Hashing and identification](Hashing-and-Identification) | Adding files, the single-pass hashes and identifying files on AniDB |
-| [Managed folders and scans](Managed-Folders-and-Scans) | Folder rules, manual scans and safe removal of missing files |
+| [Managed folders and scans](Managed-Folders-and-Scans) | Folder rules, manual and scheduled scans, settle delay and safe removal of missing files |
 | [AniDB synchronization](AniDB-Synchronization) | The command queue, MyList edits and failure handling |
 | [Renaming files](Renaming-Files) | Previewing and applying a rename to one file |
 | [Exports](Exports) | Statistics and hash exports |
@@ -39,7 +39,7 @@ Coming from AOM? Read [Migrating from AOM](Migrating-from-AOM) before the first 
 | Page | Read it for |
 |---|---|
 | [Settings reference](Settings-Reference) | Every `settings.json` key: type, default, Options control and whether it does anything |
-| [Settings files](Settings-Files) | Loading, saving, backup recovery, plain-text credentials and the AOM settings import |
+| [Settings files](Settings-Files) | Loading, saving, backup recovery, credentials in the system keystore and the AOM settings import |
 | [Rename language](Rename-Language) | Syntax, values and coercion, variables and user functions |
 | [Rename functions and objects](Rename-Functions-and-Objects) | Every built-in function and object property |
 | [Rename targets and apply](Rename-Targets-and-Apply) | How a result becomes a path, blocking rules and the stable default pattern |
