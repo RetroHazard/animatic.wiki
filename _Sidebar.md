@@ -2,24 +2,29 @@
 
 **Get started**
 
+- [Quick start](Quick-Start)
 - [Installation](Installation)
 - [Running Animatic](Running-Animatic)
 - [Data locations](Data-Locations)
 - [First launch](First-Launch)
+- [Migrating from AOM](Migrating-from-AOM)
 
-**Use Animatic**
+**The window**
 
 - [Main window](Main-Window)
 - [Library pages](Library-Pages)
+- [Options window](Options-Window)
+
+**Tasks**
+
 - [Hashing and identification](Hashing-and-Identification)
 - [Managed folders and scans](Managed-Folders-and-Scans)
+- [Managing MyList](Managing-MyList)
 - [AniDB synchronization](AniDB-Synchronization)
 - [Renaming files](Renaming-Files)
 - [Exports](Exports)
 - [External tools](External-Tools)
-- [Options window](Options-Window)
 - [Updating Animatic](Updating-Animatic)
-- [Migrating from AOM](Migrating-from-AOM)
 
 **Settings and renaming**
 
@@ -30,8 +35,9 @@
 - [Targets and apply](Rename-Targets-and-Apply)
 - [Patterns](Rename-Patterns)
 
-**Troubleshooting**
+**Help**
 
+- [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 - [Backups and recovery](Backups-and-Recovery)
 - [Network and sync problems](Network-and-Sync-Problems)
@@ -40,6 +46,7 @@
 
 **Reference**
 
+- [Glossary](Glossary)
 - [Feature parity](Feature-Parity)
 - [Releases](https://github.com/RetroHazard/animatic/releases)
 - [Developer docs](https://github.com/RetroHazard/animatic/blob/main/docs/README.md)
