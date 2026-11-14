@@ -22,15 +22,15 @@ Coming from AOM? Read [Migrating from AOM](Migrating-from-AOM) before the first 
 
 | Page | Read it for |
 |---|---|
-| [Main window](Main-Window) | Layout, status bar and progress, searching and tables, menus |
-| [Library pages](Library-Pages) | Overview, My list, Anime, Advanced search, Hashed files, Groups, Genres, Queue, Log and the anime detail window |
+| [Main window](Main-Window) | Layout, status bar and progress, searching and tables, menus, keyboard shortcuts |
+| [Library pages](Library-Pages) | Overview, MyList, Anime, Advanced search, Hashed files, Groups, Genres, Queue, Log and the anime detail window |
 | [Hashing and identification](Hashing-and-Identification) | Adding files, the single-pass hashes and identifying files on AniDB |
 | [Managed folders and scans](Managed-Folders-and-Scans) | Folder rules, manual and scheduled scans, settle delay and safe removal of missing files |
 | [AniDB synchronization](AniDB-Synchronization) | The command queue, MyList edits and failure handling |
 | [Renaming files](Renaming-Files) | Previewing and applying a rename to one file |
 | [Exports](Exports) | Statistics and hash exports |
 | [External tools](External-Tools) | External players and AVDump |
-| [Options window](Options-Window) | Every section of **Tools → Options…** |
+| [Options window](Options-Window) | Every category of **Tools → Options…** |
 | [Updating Animatic](Updating-Animatic) | Checking for, verifying and installing a newer release |
 | [Migrating from AOM](Migrating-from-AOM) | Importing an AOM databank and AOM settings |
 
@@ -42,7 +42,7 @@ Coming from AOM? Read [Migrating from AOM](Migrating-from-AOM) before the first 
 | [Settings files](Settings-Files) | Loading, saving, backup recovery, credentials in the system keystore and the AOM settings import |
 | [Rename language](Rename-Language) | Syntax, values and coercion, variables and user functions |
 | [Rename functions and objects](Rename-Functions-and-Objects) | Every built-in function and object property |
-| [Rename targets and apply](Rename-Targets-and-Apply) | How a result becomes a path, blocking rules and the stable default pattern |
+| [Rename targets and apply](Rename-Targets-and-Apply) | How a result becomes a path, blocking rules and the built-in naming conventions |
 | [Rename patterns](Rename-Patterns) | Worked patterns, pitfalls, diagnostics and how to verify a pattern |
 
 ## Troubleshooting
